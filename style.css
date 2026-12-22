@@ -98,9 +98,10 @@ section.tight { padding: 0 0 56px; }
 @keyframes blink { 50% { opacity: .35; } }
 
 .hero-art { position: relative; aspect-ratio: 1; max-width: 440px; width: 100%; justify-self: center; display: grid; place-items: center; }
-/* Логотип-крапля «дихає», як на попередній версії: плаває, а від нього розходяться кола, як від краплі на воді */
-.hero-logo { position: relative; width: 78%; height: auto; border-radius: 50%; box-shadow: 0 40px 70px -30px rgba(20, 60, 45, .55); animation: float 6s ease-in-out infinite, fadeIn .9s .2s both; }
-.ring { position: absolute; inset: 11%; border-radius: 50%; border: 1.5px solid rgba(47, 191, 143, .55); animation: ripple 4.5s ease-out infinite; pointer-events: none; }
+/* Крапля в стилі сайту; анімація — як на попередній версії: плаває, від неї розходяться кола, як від краплі на воді */
+.halo { position: absolute; inset: 14%; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #fff 0, #f3e6d6 55%, #ead9c4 100%); box-shadow: inset 0 -20px 60px rgba(160, 120, 80, .15), 0 40px 80px -40px rgba(120, 80, 40, .45); }
+.big-drop { position: relative; width: 32%; height: auto; filter: drop-shadow(0 24px 30px rgba(31, 107, 79, .35)); animation: float 6s ease-in-out infinite, fadeIn .9s .2s both; }
+.ring { position: absolute; inset: 14%; border-radius: 50%; border: 1.5px solid rgba(47, 191, 143, .55); animation: ripple 4.5s ease-out infinite; pointer-events: none; }
 .ring:nth-child(2) { animation-delay: 1.5s; }
 .ring:nth-child(3) { animation-delay: 3s; }
 @keyframes ripple { from { transform: scale(.95); opacity: .9; } to { transform: scale(1.45); opacity: 0; } }
