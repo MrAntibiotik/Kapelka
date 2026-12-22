@@ -3,4 +3,6 @@ Disallow: /
 # Тестова версія. Перед запуском замінити на:
 # User-agent: *
 # Allow: /
+# Disallow: /admin/
+# Disallow: /api/
 # Sitemap: https://ВАШ-ДОМЕН/sitemap.xml

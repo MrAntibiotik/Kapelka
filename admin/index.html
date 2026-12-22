@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Адмінка | KAPELKA</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="admin.css">
+  <meta name="theme-color" content="#06100e">
+</head>
+<body class="admin">
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="../" aria-label="KAPELKA — на сайт">
+        <svg viewBox="0 0 26 32" aria-hidden="true"><path d="M13 1C13 1 2 14 2 20.5a11 11 0 0 0 22 0C24 14 13 1 13 1Z" fill="#2fbf8f"/><path d="M8 21a5 5 0 0 0 5 5" stroke="#04130e" stroke-width="2" fill="none" stroke-linecap="round" opacity=".5"/></svg>
+        KAPELKA
+      </a>
+      <nav aria-label="Розділи адмінки" class="admin-tabs" hidden>
+        <a href="#zayavky" data-tab="zayavky">Заявки <b class="badge-new" hidden></b></a>
+        <a href="#rozklad" data-tab="rozklad">Розклад</a>
+        <a href="#tsiny" data-tab="tsiny">Ціни й тексти</a>
+      </nav>
+      <button class="link-btn" id="logout" hidden>Вийти</button>
+    </div>
+  </header>
+
+  <main class="wrap admin-main">
+    <p class="admin-msg" id="msg" role="status" aria-live="polite"></p>
+
+    <section id="login" class="admin-card" hidden>
+      <h1>Вхід для адміністратора</h1>
+      <form id="login-form" class="admin-form">
+        <label>Email <input name="email" type="email" autocomplete="username" required></label>
+        <label>Пароль <input name="password" type="password" autocomplete="current-password" required></label>
+        <button class="btn btn-primary" type="submit">Увійти</button>
+      </form>
+    </section>
+
+    <section id="zayavky" class="tab" hidden>
+      <div class="tab-head">
+        <h1>Заявки</h1>
+        <div class="chips" role="radiogroup" aria-label="Показати">
+          <label><input type="radio" name="filter" value="new" checked><span>Нові</span></label>
+          <label><input type="radio" name="filter" value="confirmed"><span>Підтверджені</span></label>
+          <label><input type="radio" name="filter" value="all"><span>Усі</span></label>
+        </div>
+        <button class="btn" id="refresh" type="button">Оновити</button>
+      </div>
+      <div id="requests" class="req-list"></div>
+    </section>
+
+    <section id="rozklad" class="tab" hidden>
+      <div class="tab-head"><h1>Розклад на 14 днів</h1></div>
+      <div id="schedule"></div>
+    </section>
+
+    <section id="tsiny" class="tab" hidden>
+      <div class="tab-head"><h1>Ціни й тексти</h1></div>
+      <p class="field-hint">Зміни з'являються на сайті протягом хвилини. Ціни вказуйте числом у гривнях, без «грн».</p>
+      <h2>Послуги</h2>
+      <div id="services" class="admin-grid"></div>
+      <h2>Тексти й контакти</h2>
+      <div id="content" class="admin-grid"></div>
+    </section>
+  </main>
+
+  <script src="vendor/supabase.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

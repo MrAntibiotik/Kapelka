@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css?v=eac48f0c">
+  <link rel="stylesheet" href="../style.css?v=c694c427">
   <script type="application/ld+json">
 [
   {
@@ -80,7 +80,7 @@
 ]
   </script>
 </head>
-<body>
+<body data-service="pokhmillya">
   <div class="progress" aria-hidden="true"></div>
   <div class="test-banner">Тестова версія сайту. Телефон, адреса, ціни та ліцензія поки що умовні.</div>
 
@@ -94,8 +94,9 @@
         <a href="../vyvedennya-iz-zapoyu/">Виведення із запою</a>
         <a href="../krapelnytsya-vid-pokhmillya/" aria-current="page">Крапельниця від похмілля</a>
         <a href="../narkoloh-dodomu/">Виїзд лікаря додому</a>
+        <a href="#zapys">Запис</a>
       </nav>
-      <a class="phone" href="tel:+380000000000">+380 00 000 00 00</a>
+      <a class="phone" href="tel:+380000000000"><span data-k="phone_display">+380 00 000 00 00</span></a>
     </div>
   </header>
 
@@ -105,7 +106,7 @@
         <div class="crumbs"><a href="../">Головна</a> / Крапельниця від похмілля</div>
         <h1>Крапельниця від похмілля <span>в Черкасах</span></h1>
         <p class="lead">Головний біль, нудота, слабкість? Крапельниця відновлює водно-сольовий баланс і самопочуття за 1–2 години. Вдома або в кабінеті.</p>
-        <div class="price-tag">від [ціна] грн <small>· точну ціну лікар назве до початку процедури</small></div>
+        <div class="price-tag">від <span data-price="pokhmillya">[ціна]</span> грн <small>· точну ціну лікар назве до початку процедури</small></div>
         <ul class="badges">
           <li>🔒 Анонімно</li>
           <li>🕐 24/7</li>
@@ -113,6 +114,7 @@
         </ul>
         <div class="actions">
           <a class="btn btn-primary" href="tel:+380000000000">Подзвонити</a>
+          <a class="btn" href="#zapys">Записатися</a>
           <a class="btn" href="https://t.me/" rel="nofollow">Telegram</a>
           <a class="btn" href="viber://chat?number=%2B380000000000">Viber</a>
         </div>
@@ -163,18 +165,29 @@
         </details>
       </div>
     </section>
+    <section class="alt booking-section" id="zapys">
+      <div class="wrap">
+        <span class="eyebrow">Запис</span>
+        <h2>Залишити заявку</h2>
+        <p class="booking-lead">Оберіть послугу й зручний час. Адміністратор зв'яжеться з вами, щоб підтвердити запис.</p>
+        <div class="booking" data-booking>
+          <noscript><p>Щоб записатися, зателефонуйте нам.</p></noscript>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <footer id="kontakty">
     <div class="wrap grid">
       <div>
         <h3>KAPELKA | Черкаси</h3>
-        <p>Комплексна допомога при залежностях.<br>Ліцензія МОЗ України № [вкажіть номер].</p>
+        <p>Комплексна допомога при залежностях.<br>Ліцензія МОЗ України № <span data-k="license">[вкажіть номер]</span>.</p>
       </div>
       <div>
         <h3>Контакти</h3>
-        <p>м. Черкаси, [адреса]<br>
-          <a href="tel:+380000000000">+380 00 000 00 00</a><br>
+        <p>м. Черкаси, <span data-k="address">[адреса]</span><br>
+          <a href="tel:+380000000000"><span data-k="phone_display">+380 00 000 00 00</span></a><br>
           Цілодобово<br>
           <a href="https://www.instagram.com/kapelka.che/">Instagram @kapelka.che</a></p>
       </div>
@@ -190,6 +203,7 @@
     <a class="btn btn-primary" href="tel:+380000000000">Подзвонити</a>
     <a class="btn" href="https://t.me/" rel="nofollow">Telegram</a>
   </div>
-  <script src="../script.js?v=eac48f0c" defer></script>
+  <script src="../script.js?v=c694c427" defer></script>
+  <script src="../form.js?v=c694c427" defer></script>
 </body>
 </html>

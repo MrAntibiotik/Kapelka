@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Як ми обробляємо ваші дані | KAPELKA</title>
+  <meta name="description" content="Які дані збирає форма заявки KAPELKA, навіщо, де і скільки вони зберігаються.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css?v=c694c427">
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="test-banner">Тестова версія сайту. Телефон, адреса, ціни та ліцензія поки що умовні.</div>
+
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="../" aria-label="KAPELKA — на головну">
+        <svg viewBox="0 0 26 32" aria-hidden="true"><path d="M13 1C13 1 2 14 2 20.5a11 11 0 0 0 22 0C24 14 13 1 13 1Z" fill="#2fbf8f"/><path d="M8 21a5 5 0 0 0 5 5" stroke="#04130e" stroke-width="2" fill="none" stroke-linecap="round" opacity=".5"/></svg>
+        KAPELKA
+      </a>
+      <nav aria-label="Послуги">
+        <a href="../vyvedennya-iz-zapoyu/">Виведення із запою</a>
+        <a href="../krapelnytsya-vid-pokhmillya/">Крапельниця від похмілля</a>
+        <a href="../narkoloh-dodomu/">Виїзд лікаря додому</a>
+        <a href="../#zapys">Запис</a>
+      </nav>
+      <a class="phone" href="tel:+380000000000"><span data-k="phone_display">+380 00 000 00 00</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="crumbs"><a href="../">Головна</a> / Обробка даних</div>
+        <h1>Як ми обробляємо <span>ваші дані</span></h1>
+        <p class="lead">Коротко: беремо лише номер телефону й, за бажанням, ім'я, щоб зв'язатися щодо запису. Через 90 днів заявка видаляється.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap legal">
+        <p class="field-hint"><b>Чернетка.</b> Текст має перевірити юрист до запуску сайту для пацієнтів. Дані в квадратних дужках треба заповнити.</p>
+
+        <h2>Хто обробляє дані</h2>
+        <p>Володілець даних: [повна назва ФОП або ТОВ, код ЄДРПОУ / РНОКПП], м. Черкаси, <span data-k="address">[адреса]</span>. Контакт: <a href="tel:+380000000000"><span data-k="phone_display">+380 00 000 00 00</span></a>.</p>
+
+        <h2>Які дані збирає форма</h2>
+        <ul>
+          <li>номер телефону (обов'язково);</li>
+          <li>ім'я або псевдонім (необов'язково, справжнє ім'я не потрібне);</li>
+          <li>обрана послуга, бажана дата й час, зручний спосіб зв'язку;</li>
+          <li>час надсилання заявки й час, коли ви дали згоду.</li>
+        </ul>
+        <p>Ми не просимо описувати симптоми, діагнози чи скарги. Будь ласка, не пишіть їх у формі. Про стан здоров'я лікар запитає під час розмови.</p>
+
+        <h2>Навіщо</h2>
+        <p>Щоб зв'язатися з вами, погодити час і нагадати про запис. Дані не використовуються для реклами й не передаються іншим особам, крім технічних сервісів нижче.</p>
+
+        <h2>Де зберігаються</h2>
+        <ul>
+          <li><b>Supabase</b> — база даних заявок, сервер у [регіон, напр. Франкфурт, ЄС]. Доступ мають лише адміністратори клініки за паролем.</li>
+          <li><b>Cloudflare</b> — хостинг сайту й захист форми від спаму (Turnstile).</li>
+          <li><b>Telegram</b> — адміністратор отримує лише повідомлення «Нова заявка №…», без вашого телефону й імені.</li>
+        </ul>
+
+        <h2>Скільки зберігаються</h2>
+        <p>Заявка автоматично видаляється через 90 днів після надсилання. Якщо ви стали пацієнтом, медична документація ведеться окремо, за правилами МОЗ, і на цьому сайті не зберігається.</p>
+
+        <h2>Ваші права</h2>
+        <p>Ви можете дізнатися, які ваші дані ми зберігаємо, виправити їх або попросити видалити раніше. Для цього зателефонуйте нам. Також ви маєте право звернутися до Уповноваженого Верховної Ради України з прав людини.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="kontakty">
+    <div class="wrap grid">
+      <div>
+        <h3>KAPELKA | Черкаси</h3>
+        <p>Комплексна допомога при залежностях.<br>Ліцензія МОЗ України № <span data-k="license">[вкажіть номер]</span>.</p>
+      </div>
+      <div>
+        <h3>Контакти</h3>
+        <p>м. Черкаси, <span data-k="address">[адреса]</span><br>
+          <a href="tel:+380000000000"><span data-k="phone_display">+380 00 000 00 00</span></a><br>
+          Цілодобово<br>
+          <a href="https://www.instagram.com/kapelka.che/">Instagram @kapelka.che</a></p>
+      </div>
+      <div>
+        <h3>Послуги</h3>
+        <p><a href="../vyvedennya-iz-zapoyu/">Виведення із запою</a><br><a href="../krapelnytsya-vid-pokhmillya/">Крапельниця від похмілля</a><br><a href="../narkoloh-dodomu/">Виїзд лікаря додому</a></p>
+      </div>
+    </div>
+    <div class="wrap"><p class="note">Інформація на сайті не замінює консультацію лікаря. Є протипоказання.</p></div>
+  </footer>
+
+  <div class="callbar">
+    <a class="btn btn-primary" href="tel:+380000000000">Подзвонити</a>
+    <a class="btn" href="https://t.me/" rel="nofollow">Telegram</a>
+  </div>
+  <script src="../script.js?v=c694c427" defer></script>
+  </body>
+</html>
