@@ -344,3 +344,55 @@ details[open] summary::after { transform: rotate(45deg); }
   .services { background: linear-gradient(180deg, var(--brand-dark-2) 0 170px, var(--bg) 170px); }
 }
 .top nav a[aria-current="page"] { color: var(--accent); border-color: var(--accent); }
+
+/* ---------- Форма заявки й запису ---------- */
+.booking-lead { color: var(--muted); margin: -12px 0 24px; max-width: 640px; }
+.booking-form {
+  display: grid; gap: 18px; max-width: 640px; padding: 26px 24px;
+  background: var(--card); border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow);
+}
+.booking .field { display: grid; gap: 6px; margin: 0; padding: 0; border: 0; min-width: 0; }
+.booking .field-row { display: grid; gap: 14px; grid-template-columns: 1fr 1fr; }
+.booking .field-row[hidden], .booking .field-hint[hidden] { display: none; }
+.booking label, .booking legend { font-weight: 700; font-size: 15px; padding: 0; }
+.booking label small { font-weight: 400; color: var(--muted); }
+.booking input:not([type="radio"]):not([type="checkbox"]), .booking select {
+  width: 100%; font: inherit; font-size: 16px; color: var(--text);
+  padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: #fff;
+}
+.booking input:focus, .booking select:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: var(--accent); }
+.booking [aria-invalid="true"] { border-color: var(--warn) !important; outline-color: var(--warn); }
+.booking .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.booking .chips label { font-weight: 600; cursor: pointer; }
+.booking .chips input { position: absolute; opacity: 0; pointer-events: none; }
+.booking .chips span {
+  display: inline-block; padding: 9px 16px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--bg-soft); transition: background .15s, border-color .15s;
+}
+.booking .chips input:checked + span { background: var(--accent); border-color: var(--accent); color: #04130e; }
+.booking .chips input:focus-visible + span { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+.booking .consent { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; font-size: 14px; color: var(--muted); }
+.booking .consent input { width: 20px; height: 20px; margin-top: 2px; flex: none; accent-color: var(--accent-ink); }
+.booking .field-hint { margin: 0; font-size: 14px; color: var(--muted); }
+.booking .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.booking .btn { justify-self: start; font: inherit; font-weight: 700; cursor: pointer; }
+.booking .btn[disabled] { opacity: .7; cursor: wait; }
+.booking-msg { margin: 0; font-weight: 600; }
+.booking-msg:empty { display: none; }
+.booking-err { color: var(--warn); }
+.booking-done {
+  max-width: 640px; padding: 24px; border-radius: 20px; background: #dff3ea; border: 1px solid var(--accent);
+}
+.booking-done b { font-size: 20px; }
+.booking-done p { margin: 8px 0 0; }
+@media (max-width: 760px) {
+  .booking .field-row { grid-template-columns: 1fr; }
+  .booking-form { padding: 20px 16px; }
+  .booking .btn { justify-self: stretch; }
+}
+
+/* ---------- Сторінка про обробку даних ---------- */
+.legal { max-width: 760px; }
+.legal h2 { font-size: 24px; margin: 32px 0 10px; }
+.legal ul { padding-left: 20px; }
+.legal .field-hint { padding: 14px 18px; border-radius: 12px; background: var(--warn-bg); border: 1px solid var(--warn-line); color: var(--text); }

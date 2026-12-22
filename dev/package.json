@@ -1,0 +1,13 @@
+{
+  "name": "kapelka-dev",
+  "private": true,
+  "description": "Лише для локальної перевірки. Сайту на Cloudflare ці пакети не потрібні.",
+  "type": "module",
+  "scripts": {
+    "test": "node e2e.mjs"
+  },
+  "devDependencies": {
+    "@supabase/supabase-js": "^2.121.0",
+    "wrangler": "^4.176.2"
+  }
+}

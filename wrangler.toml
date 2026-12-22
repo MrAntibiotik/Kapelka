@@ -1,0 +1,5 @@
+# Налаштування Cloudflare Pages. Секрети (ключі Supabase, токен Telegram) тут НЕ зберігаються:
+# їх задають у Cloudflare → Pages → kapelka → Settings → Variables and Secrets.
+name = "kapelka"
+pages_build_output_dir = "site"
+compatibility_date = "2025-12-01"
