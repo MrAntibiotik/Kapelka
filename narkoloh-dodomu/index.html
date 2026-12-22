@@ -2,7 +2,7 @@
 <html lang="uk">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Виклик нарколога додому в Черкасах — анонімно, цілодобово | KAPELKA</title>
   <meta name="description" content="Виклик лікаря-нарколога додому в Черкасах: крапельниця, детоксикація, консультація рідних. Анонімно, 24/7, по всіх районах міста. Ціна від [ціна] грн.">
   <!-- Тестова версія: прибрати noindex перед запуском -->
@@ -10,14 +10,15 @@
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css?v=c694c427">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css?v=c406db06">
+  <meta name="theme-color" content="#fbf6ef">
   <script type="application/ld+json">
 [
   {
     "@context": "https://schema.org",
     "@type": "MedicalProcedure",
-    "name": "Виїзд лікаря додому",
+    "name": "Виїзд лікаря-нарколога додому",
     "description": "Виклик лікаря-нарколога додому в Черкасах: крапельниця, детоксикація, консультація рідних. Анонімно, 24/7, по всіх районах міста. Ціна від [ціна] грн.",
     "provider": {
       "@type": "MedicalClinic",
@@ -55,7 +56,15 @@
         "name": "Чи дізнаються сусіди?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Лікар приїжджає без маркованого авто та спецформи. Візит повністю конфіденційний."
+          "text": "Лікар приїжджає без маркованого авто й спецформи. Візит повністю конфіденційний."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Що, як вдома лікуватися неспокійно?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Можна на кілька днів переїхати в наш домашній стаціонар: окрема кімната, тиша, медсестра поруч цілодобово."
         }
       }
     ]
@@ -73,7 +82,7 @@
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Виїзд лікаря додому"
+        "name": "Виїзд лікаря-нарколога додому"
       }
     ]
   }
@@ -81,129 +90,154 @@
   </script>
 </head>
 <body data-service="dodomu">
-  <div class="progress" aria-hidden="true"></div>
-  <div class="test-banner">Тестова версія сайту. Телефон, адреса, ціни та ліцензія поки що умовні.</div>
+  <div class="test-banner">Тестова версія. Телефон, адреса, ціни та фото поки що умовні.</div>
 
-  <header class="top">
-    <div class="wrap">
-      <a class="logo" href="../" aria-label="KAPELKA — на головну">
-        <svg viewBox="0 0 26 32" aria-hidden="true"><path d="M13 1C13 1 2 14 2 20.5a11 11 0 0 0 22 0C24 14 13 1 13 1Z" fill="#2fbf8f"/><path d="M8 21a5 5 0 0 0 5 5" stroke="#04130e" stroke-width="2" fill="none" stroke-linecap="round" opacity=".5"/></svg>
-        KAPELKA
+  <header class="bar">
+    <div class="wrap bar-in">
+      <a class="brand" href="../" aria-label="KAPELKA — на головну">
+        <svg class="drop" viewBox="0 0 100 150" aria-hidden="true"><path d="M50 3C51 30 63 50 75 68C88 88 90 106 83 119C76 132 64 138 50 138C36 138 24 132 17 119C10 106 12 88 25 68C37 50 49 30 50 3Z"/><path class="drop-hl" d="M32 80C26 92 26 106 31 114"/></svg>
+        <span>KAPELKA</span>
       </a>
-      <nav aria-label="Послуги">
-        <a href="../vyvedennya-iz-zapoyu/">Виведення із запою</a>
-        <a href="../krapelnytsya-vid-pokhmillya/">Крапельниця від похмілля</a>
-        <a href="../narkoloh-dodomu/" aria-current="page">Виїзд лікаря додому</a>
+      <nav class="nav" id="nav" aria-label="Розділи">
+        <a href="../#poslugy">Послуги</a>
+        <a href="../statsionar/">Стаціонар</a>
+        <a href="../#yak">Як це відбувається</a>
+        <a href="../#likar">Лікар</a>
         <a href="#zapys">Запис</a>
+        <a href="#kontakty">Контакти</a>
       </nav>
-      <a class="phone" href="tel:+380000000000"><span data-k="phone_display">+380 00 000 00 00</span></a>
+      <div class="bar-act">
+        <button class="pill ghost menu-btn" type="button" aria-controls="nav" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>Меню
+        </button>
+        <a class="pill solid" href="tel:+380000000000"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1l-2.25 2.2Z"/></svg><span class="hide-s">Подзвонити</span></a>
+      </div>
     </div>
   </header>
 
   <main>
-    <section class="hero">
+    <section class="hero page-hero">
       <div class="wrap">
-        <div class="crumbs"><a href="../">Головна</a> / Виїзд лікаря додому</div>
-        <h1>Виклик нарколога додому <span>в Черкасах</span></h1>
-        <p class="lead">Лікар приїде з усім необхідним для крапельниці та детоксикації. Анонімно, цілодобово, по всіх районах Черкас.</p>
-        <div class="price-tag">від <span data-price="dodomu">[ціна]</span> грн <small>· точну ціну лікар назве до початку процедури</small></div>
-        <ul class="badges">
-          <li>🔒 Анонімно</li>
-          <li>🕐 24/7</li>
-          <li>🩺 Огляд лікаря</li>
-        </ul>
-        <div class="actions">
-          <a class="btn btn-primary" href="tel:+380000000000">Подзвонити</a>
-          <a class="btn" href="#zapys">Записатися</a>
-          <a class="btn" href="https://t.me/" rel="nofollow">Telegram</a>
-          <a class="btn" href="viber://chat?number=%2B380000000000">Viber</a>
+        <div class="sub-in">
+          <nav class="crumbs" aria-label="Ви тут"><a href="../">Головна</a><span aria-hidden="true">/</span>Виїзд лікаря додому</nav>
+          <span class="chip"><i></i>Без маркованого авто · 24/7</span>
+          <h1>Лікар приїде додому <em>непомітно</em></h1>
+          <p class="lead">З усім необхідним для крапельниці й детоксикації. Без маркованого авто й спецформи — сусіди не дізнаються. По всіх районах Черкас.</p>
+          <p class="price-pill">від <b><span data-price="dodomu">[ціна]</span> грн</b><small>точну ціну лікар назве до початку</small></p>
+          <div class="cta">
+            <a class="pill solid big" href="tel:+380000000000">Подзвонити зараз</a>
+            <a class="pill line big" href="https://t.me/" rel="nofollow"><span class="hide-s">Написати в</span>Telegram</a>
+            <a class="pill line big" href="viber://chat?number=%2B380000000000">Viber</a>
+            <a class="pill line big" href="#zapys">Записатися</a>
+          </div>
         </div>
       </div>
     </section>
 
     <section>
       <div class="wrap">
-        <h2>Коли звертатися</h2>
-        <ul class="badges">
-          <li>людина не може або не хоче їхати до клініки</li>
-          <li>запій, абстиненція, «ломка»</li>
-          <li>потрібна консультація для рідних</li>
+        <div class="head"><span class="eyebrow">Ситуація</span><h2>Коли звертатися</h2></div>
+        <ul class="tags">
+          <li>людина не може або не хоче їхати з дому</li>
+          <li>запій, абстиненція</li>
+          <li>потрібна порада для рідних</li>
           <li>важливо, щоб ніхто не дізнався</li>
         </ul>
-        <div class="alert" style="margin-top:24px">
-          <strong>Одразу телефонуйте 103,</strong> якщо є судоми, галюцинації, втрата свідомості, біль у грудях або блювання з кров'ю.
+        <div class="alert">
+          <b>Одразу викликайте швидку — 103,</b> якщо є судоми, втрата свідомості, галюцинації, біль у грудях, задишка або блювання з кров'ю.
         </div>
       </div>
     </section>
 
-    <section class="alt">
+    <section class="soft">
       <div class="wrap">
-        <h2>Як проходить</h2>
+        <div class="head"><span class="eyebrow">Крок за кроком</span><h2>Як це відбувається</h2></div>
         <ol class="steps">
-          <li><strong>Дзвінок.</strong> Повідомляєте адресу та стан. Лікар виїжджає.</li>
-          <li><strong>Огляд на місці.</strong> Оцінка стану та протипоказань.</li>
-          <li><strong>Допомога.</strong> Крапельниця, детоксикація, стабілізація стану.</li>
-          <li><strong>План.</strong> Рекомендації пацієнту й рідним, варіанти подальшого відновлення.</li>
+          <li class="glass"><b>Дзвінок</b><span>Повідомляєте адресу й стан. Лікар підкаже, що робити до приїзду.</span></li>
+          <li class="glass"><b>Огляд на місці</b><span>Оцінка стану й протипоказань. Ціна — до початку.</span></li>
+          <li class="glass"><b>Допомога</b><span>Крапельниця, детоксикація, стабілізація стану.</span></li>
+          <li class="glass"><b>План</b><span>Рекомендації пацієнту й рідним, психолог і відновлення за бажанням.</span></li>
         </ol>
       </div>
     </section>
 
     <section>
       <div class="wrap">
-        <h2>Часті питання</h2>
-        <details>
-          <summary>Як швидко приїде лікар?</summary>
-          <p>Зазвичай <span data-k="arrival_time">[час]</span> хвилин по Черкасах, залежно від району та завантаженості.</p>
-        </details>
-        <details>
-          <summary>Чи приїде лікар уночі?</summary>
-          <p>Так, ми працюємо цілодобово, без вихідних.</p>
-        </details>
-        <details>
-          <summary>Чи дізнаються сусіди?</summary>
-          <p>Лікар приїжджає без маркованого авто та спецформи. Візит повністю конфіденційний.</p>
-        </details>
+        <div class="head"><span class="eyebrow">Чому KAPELKA</span><h2>Спокійно й чесно</h2></div>
+        <div class="grid4">
+          <article class="glass p-item"><span class="ico">🔒</span><h3>Анонімно</h3><p>Без обліку й довідок. Достатньо імені, яке ви оберете самі.</p></article>
+          <article class="glass p-item"><span class="ico">🏠</span><h3>Як удома</h3><p>Окрема кімната, кухня, тиша замість лікарняних коридорів.</p></article>
+          <article class="glass p-item"><span class="ico">🩺</span><h3>Один лікар</h3><p>Веде вас від першого дзвінка до кінця й лишається на зв'язку.</p></article>
+          <article class="glass p-item"><span class="ico">₴</span><h3>Ціна наперед</h3><p>Називаємо до початку лікування. Без прихованих доплат.</p></article>
+        </div>
       </div>
     </section>
-    <section class="alt booking-section" id="zapys">
-      <div class="wrap">
-        <span class="eyebrow">Запис</span>
-        <h2>Залишити заявку</h2>
-        <p class="booking-lead">Оберіть послугу й зручний час. Адміністратор зв'яжеться з вами, щоб підтвердити запис.</p>
+
+    <section class="soft">
+      <div class="wrap faq">
+        <div class="head"><span class="eyebrow">Питання</span><h2>Часто запитують</h2></div>
+        <details class="glass"><summary>Як швидко приїде лікар?</summary><p>Зазвичай <span data-k="arrival_time">[час]</span> хвилин по Черкасах, залежно від району та завантаженості.</p></details>
+        <details class="glass"><summary>Чи приїде лікар уночі?</summary><p>Так, ми працюємо цілодобово, без вихідних.</p></details>
+        <details class="glass"><summary>Чи дізнаються сусіди?</summary><p>Лікар приїжджає без маркованого авто й спецформи. Візит повністю конфіденційний.</p></details>
+        <details class="glass"><summary>Що, як вдома лікуватися неспокійно?</summary><p>Можна на кілька днів переїхати в наш домашній стаціонар: окрема кімната, тиша, медсестра поруч цілодобово.</p></details>
+      </div>
+    </section>
+
+    <section class="booking-section" id="zapys">
+      <div class="wrap book">
+        <div class="head">
+          <span class="eyebrow">Запис</span>
+          <h2>Важко говорити? Напишіть тут</h2>
+          <p class="sub">Залиште номер і зручний час, адміністратор зв'яжеться з вами так, як ви оберете.</p>
+        </div>
         <div class="booking" data-booking>
           <noscript><p>Щоб записатися, зателефонуйте нам.</p></noscript>
         </div>
       </div>
     </section>
 
+    <section>
+      <div class="wrap">
+        <div class="head"><span class="eyebrow">Інші послуги</span><h2>Може знадобитися</h2></div>
+        <div class="svc-grid three">
+          <a class="svc glass mini" href="../vyvedennya-iz-zapoyu/"><h3>Виведення із запою</h3><span class="more">Детальніше →</span></a>
+          <a class="svc glass mini" href="../statsionar/"><h3>Домашній стаціонар</h3><span class="more">Детальніше →</span></a>
+          <a class="svc glass mini" href="../krapelnytsya-vid-pokhmillya/"><h3>Крапельниця від похмілля</h3><span class="more">Детальніше →</span></a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer id="kontakty">
-    <div class="wrap grid">
+    <div class="wrap foot">
       <div>
-        <h3>KAPELKA | Черкаси</h3>
-        <p>Комплексна допомога при залежностях.<br>Ліцензія МОЗ України № <span data-k="license">[вкажіть номер]</span>.</p>
+        <a class="brand" href="../"><svg class="drop" viewBox="0 0 100 150" aria-hidden="true"><path d="M50 3C51 30 63 50 75 68C88 88 90 106 83 119C76 132 64 138 50 138C36 138 24 132 17 119C10 106 12 88 25 68C37 50 49 30 50 3Z"/><path class="drop-hl" d="M32 80C26 92 26 106 31 114"/></svg><span>KAPELKA</span></a>
+        <p>Анонімна допомога при залежностях у Черкасах.<br>Ліцензія МОЗ України № <span data-k="license">[вкажіть номер]</span>.</p>
       </div>
       <div>
         <h3>Контакти</h3>
         <p>м. Черкаси, <span data-k="address">[адреса]</span><br>
-          <a href="tel:+380000000000"><span data-k="phone_display">+380 00 000 00 00</span></a><br>
-          Цілодобово<br>
+          <a href="tel:+380000000000"><span data-k="phone_display">+380 00 000 00 00</span></a> · цілодобово<br>
           <a href="https://www.instagram.com/kapelka.che/">Instagram @kapelka.che</a></p>
       </div>
       <div>
         <h3>Послуги</h3>
-        <p><a href="../vyvedennya-iz-zapoyu/">Виведення із запою</a><br><a href="../krapelnytsya-vid-pokhmillya/">Крапельниця від похмілля</a><br><a href="../narkoloh-dodomu/">Виїзд лікаря додому</a></p>
+        <p><a href="../vyvedennya-iz-zapoyu/">Виведення із запою</a><br>
+          <a href="../statsionar/">Домашній стаціонар</a><br>
+          <a href="../narkoloh-dodomu/">Виїзд лікаря додому</a><br>
+          <a href="../krapelnytsya-vid-pokhmillya/">Крапельниця від похмілля</a></p>
       </div>
     </div>
-    <div class="wrap"><p class="note">Інформація на сайті не замінює консультацію лікаря. Є протипоказання.</p></div>
+    <div class="wrap small"><a href="../pryvatnist/">Обробка даних</a> · Інформація на сайті не замінює консультацію лікаря. Є протипоказання.</div>
   </footer>
 
-  <div class="callbar">
-    <a class="btn btn-primary" href="tel:+380000000000">Подзвонити</a>
-    <a class="btn" href="https://t.me/" rel="nofollow">Telegram</a>
-  </div>
-  <script src="../script.js?v=c694c427" defer></script>
-  <script src="../form.js?v=c694c427" defer></script>
+  <nav class="dock" aria-label="Швидкий зв'язок">
+    <a class="pill solid" href="tel:+380000000000">Подзвонити</a>
+    <a class="pill line" href="https://t.me/" rel="nofollow">Telegram</a>
+    <a class="pill line" href="viber://chat?number=%2B380000000000">Viber</a>
+  </nav>
+
+  <script src="../script.js?v=c406db06" defer></script>
+  <script src="../form.js?v=c406db06" defer></script>
 </body>
 </html>
