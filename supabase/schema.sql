@@ -178,7 +178,8 @@ grant execute on function public.is_admin() to authenticated;
 insert into public.services (key, title, price_from, sort) values
   ('zapiy',      'Виведення із запою',       null, 1),
   ('pokhmillya', 'Крапельниця від похмілля', null, 2),
-  ('dodomu',     'Виїзд лікаря додому',      null, 3)
+  ('dodomu',     'Виїзд лікаря додому',      null, 3),
+  ('statsionar', 'Домашній стаціонар',       null, 4)
 on conflict (key) do nothing;
 
 insert into public.content (key, label, value, sort) values
