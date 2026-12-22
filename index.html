@@ -43,7 +43,7 @@
   <header class="bar">
     <div class="wrap bar-in">
       <a class="brand" href="./" aria-label="KAPELKA — на головну">
-        <svg class="drop" viewBox="0 0 26 32" aria-hidden="true"><path d="M13 1C13 1 2 14 2 20.5a11 11 0 0 0 22 0C24 14 13 1 13 1Z"/><path class="drop-hl" d="M8 21a5 5 0 0 0 5 5"/></svg>
+        <svg class="drop" viewBox="0 0 100 150" aria-hidden="true"><path d="M50 3C51 30 63 50 75 68C88 88 90 106 83 119C76 132 64 138 50 138C36 138 24 132 17 119C10 106 12 88 25 68C37 50 49 30 50 3Z"/><path class="drop-hl" d="M32 80C26 92 26 106 31 114"/></svg>
         <span>KAPELKA</span>
       </a>
       <nav class="nav" id="nav" aria-label="Розділи">
@@ -81,7 +81,44 @@
         <div class="hero-art" aria-hidden="true">
           <span class="ring"></span><span class="ring"></span><span class="ring"></span>
           <div class="halo"></div>
-          <svg class="big-drop" viewBox="0 0 26 32"><defs><linearGradient id="dg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6fd3a8"/><stop offset="1" stop-color="#2e8b67"/></linearGradient></defs><path d="M13 1C13 1 2 14 2 20.5a11 11 0 0 0 22 0C24 14 13 1 13 1Z" fill="url(#dg)"/><path d="M8 21a5 5 0 0 0 5 5" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round" opacity=".7"/></svg>
+          <svg class="big-drop" viewBox="0 0 100 150" aria-hidden="true">
+            <defs>
+              <radialGradient id="dBody" cx="48%" cy="66%" r="62%">
+                <stop offset="0" stop-color="#b8f7da"/>
+                <stop offset=".28" stop-color="#4cc796"/>
+                <stop offset=".62" stop-color="#147556"/>
+                <stop offset=".88" stop-color="#073326"/>
+                <stop offset="1" stop-color="#041f17"/>
+              </radialGradient>
+              <linearGradient id="dRim" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#e9fff5" stop-opacity=".9"/>
+                <stop offset=".25" stop-color="#e9fff5" stop-opacity="0"/>
+                <stop offset=".8" stop-color="#e9fff5" stop-opacity="0"/>
+                <stop offset="1" stop-color="#e9fff5" stop-opacity=".55"/>
+              </linearGradient>
+              <radialGradient id="dCaustic" cx="50%" cy="100%" r="60%">
+                <stop offset="0" stop-color="#e6fff3" stop-opacity=".95"/>
+                <stop offset="1" stop-color="#e6fff3" stop-opacity="0"/>
+              </radialGradient>
+              <radialGradient id="dShadow" cx="50%" cy="50%" r="50%">
+                <stop offset="0" stop-color="#1f6b4f" stop-opacity=".45"/>
+                <stop offset="1" stop-color="#1f6b4f" stop-opacity="0"/>
+              </radialGradient>
+              <filter id="dSoft"><feGaussianBlur stdDeviation="1.2"/></filter>
+            </defs>
+            <ellipse class="drop-shadow" cx="50" cy="143" rx="30" ry="5" fill="url(#dShadow)"/>
+            <path id="dShape" d="M50 3C51 30 63 50 75 68C88 88 90 106 83 119C76 132 64 138 50 138C36 138 24 132 17 119C10 106 12 88 25 68C37 50 49 30 50 3Z" fill="url(#dBody)"/>
+            <path d="M50 3C51 30 63 50 75 68C88 88 90 106 83 119C76 132 64 138 50 138C36 138 24 132 17 119C10 106 12 88 25 68C37 50 49 30 50 3Z" fill="url(#dRim)" opacity=".7"/>
+            <path d="M50 3C51 30 63 50 75 68C88 88 90 106 83 119C76 132 64 138 50 138C36 138 24 132 17 119C10 106 12 88 25 68C37 50 49 30 50 3Z" fill="none" stroke="#0a3b2d" stroke-opacity=".35" stroke-width="1"/>
+            <ellipse cx="50" cy="124" rx="24" ry="11" fill="url(#dCaustic)" opacity=".85"/>
+            <path d="M20 112C24 126 36 134 50 134C64 134 76 126 80 112C74 122 63 128 50 128C37 128 26 122 20 112Z" fill="#d9fff0" opacity=".8" filter="url(#dSoft)"/>
+            <path d="M78 76C86 90 86 104 80 114C82 102 80 90 72 80Z" fill="#bff5dd" opacity=".55" filter="url(#dSoft)"/>
+            <path d="M50 3C49 30 37 50 25 68C12 88 10 106 17 119" fill="none" stroke="#f2fff9" stroke-width="1.4" stroke-opacity=".75" stroke-linecap="round"/>
+            <path d="M30 78C24 92 23 106 29 116C26 102 28 90 36 76C40 69 45 60 47 50C42 60 35 68 30 78Z" fill="#fff" opacity=".85" filter="url(#dSoft)"/>
+            <path d="M47 14C47 26 44 38 40 48C45 40 48 28 47 14Z" fill="#fff" opacity=".7"/>
+            <ellipse cx="68" cy="104" rx="3.2" ry="6" transform="rotate(20 68 104)" fill="#fff" opacity=".55" filter="url(#dSoft)"/>
+            <circle cx="35" cy="100" r="2" fill="#fff" opacity=".9"/>
+          </svg>
           <div class="float f1"><b>🔒 Без обліку</b><small>і без передачі даних</small></div>
           <div class="float f2"><b>🏠 Як удома</b><small>затишна кімната, не палата</small></div>
           <div class="float f3"><b>🩺 Лікар поруч</b><small>нагляд медсестри 24/7</small></div>
@@ -261,7 +298,7 @@
   <footer id="kontakty">
     <div class="wrap foot">
       <div>
-        <a class="brand" href="./"><svg class="drop" viewBox="0 0 26 32" aria-hidden="true"><path d="M13 1C13 1 2 14 2 20.5a11 11 0 0 0 22 0C24 14 13 1 13 1Z"/><path class="drop-hl" d="M8 21a5 5 0 0 0 5 5"/></svg><span>KAPELKA</span></a>
+        <a class="brand" href="./"><svg class="drop" viewBox="0 0 100 150" aria-hidden="true"><path d="M50 3C51 30 63 50 75 68C88 88 90 106 83 119C76 132 64 138 50 138C36 138 24 132 17 119C10 106 12 88 25 68C37 50 49 30 50 3Z"/><path class="drop-hl" d="M32 80C26 92 26 106 31 114"/></svg><span>KAPELKA</span></a>
         <p>Анонімна допомога при залежностях у Черкасах.<br>Ліцензія МОЗ України № <span data-k="license">[вкажіть номер]</span>.</p>
       </div>
       <div>
